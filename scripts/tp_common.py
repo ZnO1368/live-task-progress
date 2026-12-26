@@ -249,7 +249,14 @@ def kill_tree(pid) -> None:
         import signal
 
         try:
-            os.killpg(os.getpgid(pid), signal.SIGTERM)
+            pg = os.getpgid(pid)
+            # only signal the whole group when the child lives in its own
+            # group/session (detached); otherwise killpg would take down the
+            # caller's group too (e.g. the test runner)
+            if pg != os.getpgid(0):
+                os.killpg(pg, signal.SIGTERM)
+            else:
+                os.kill(pid, signal.SIGTERM)
         except Exception:
             try:
                 os.kill(pid, signal.SIGTERM)
