@@ -159,7 +159,7 @@ python $S/progress_widget.py --ensure
 python -m unittest discover -s tests -v
 ```
 
-25 unit/integration tests: progress detection, state helpers, write lock & process suspend, stale cleanup, download / resume / SHA-256 (using a local HTTP Range server, no internet needed), and the full `tw.py` CLI path (run / stop / log / pause-resume). Stdlib only. GitHub Actions runs them on Ubuntu / Windows / macOS (see [`.github/workflows/tests.yml`](.github/workflows/tests.yml)).
+25 unit/integration tests: progress detection, state helpers, write lock & process suspend, stale cleanup, download / resume / SHA-256 (using a local HTTP Range server, no internet needed), and the full `tw.py` CLI path (run / stop / log / pause-resume). Stdlib only. GitHub Actions runs them on Ubuntu / Windows (see [`.github/workflows/tests.yml`](.github/workflows/tests.yml)).
 
 ## Data & state
 

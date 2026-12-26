@@ -159,7 +159,7 @@ python $S/progress_widget.py --ensure
 python -m unittest discover -s tests -v
 ```
 
-25 个单元/集成测试：进度识别、状态工具、写锁与进程挂起、过期清理、下载 / 断点续传 / SHA-256 校验（本地起 HTTP Range 服务器，无需外网），以及 `tw.py` CLI 的 run / stop / log / 暂停恢复全链路。纯标准库。GitHub Actions 会在 Ubuntu / Windows / macOS 上自动运行（[`.github/workflows/tests.yml`](.github/workflows/tests.yml)）。
+25 个单元/集成测试：进度识别、状态工具、写锁与进程挂起、过期清理、下载 / 断点续传 / SHA-256 校验（本地起 HTTP Range 服务器，无需外网），以及 `tw.py` CLI 的 run / stop / log / 暂停恢复全链路。纯标准库。GitHub Actions 会在 Ubuntu / Windows 上自动运行（[`.github/workflows/tests.yml`](.github/workflows/tests.yml)）。
 
 ## 数据与状态
 
