@@ -1,0 +1,7 @@
+{
+  "_comment": "把下面 command 里的 python 路径和用户名换成你本机的，然后合并进 ~/.claude/settings.json",
+  "statusLine": {
+    "type": "command",
+    "command": "\"C:/path/to/python.exe\" \"C:/Users/<you>/.claude/skills/live-task-progress/scripts/statusline.py\""
+  }
+}
